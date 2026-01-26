@@ -7,8 +7,8 @@
 **Kashish Khatri**  
 MS Computer Science @ Northeastern University  
 📧 khatri.kas@northeastern.edu  
-🔗 [LinkedIn](https://linkedin.com/in/kashishkhatri)  
-💻 [GitHub](https://github.com/kashishkhatri)
+🔗 [LinkedIn](https://www.linkedin.com/in/kashish-khatri-b5a762271/)  
+💻 [GitHub]([https://github.com/kashishkhatri](https://github.com/kashish-219))
 
 ## 🎓 Class
 
