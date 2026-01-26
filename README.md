@@ -15,7 +15,7 @@ MS Computer Science @ Northeastern University
 **CS5610 - Web Development**  
 Northeastern University, Khoury College of Computer Sciences  
 Spring 2026  
-**Class Link:** [CS5610 Course Page](https://johnguerra.co/classes/webDevelopment_spring_2026/)
+**Class Link:** [CS5610 Course Page]([https://johnguerra.co/classes/webDevelopment_spring_2026/](https://johnguerra.co/classes/webDevelopment_online_spring_2026/))
 
 ## 🎯 Project Objective
 
