@@ -221,7 +221,7 @@ All AI-generated code was thoroughly reviewed, tested, and modified to ensure:
 
 ## 🎬 Video Demo
 
-[Watch the demo on YouTube](https://youtube.com/watch?v=YOUR_VIDEO_ID)
+[Watch the demo on YouTube](https://drive.google.com/file/d/14Knhcw2OjRVfMCs-UgAOQElMs5Q-GkVU/view?usp=sharing)
 
 _3-minute narrated walkthrough demonstrating all features including the interactive terminal._
 

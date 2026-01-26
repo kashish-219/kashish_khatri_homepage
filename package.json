@@ -1,14 +1,14 @@
 {
-  "name": "kashish-khatri-portfolio",
+  "name": "kashish-khatri-homepage",
   "version": "1.0.0",
   "type": "module",
-  "description": "Personal portfolio website for Kashish Khatri - MS Computer Science student at Northeastern University",
+  "description": "Personal HomePage website for Kashish Khatri - MS Computer Science student at Northeastern University",
   "author": "Kashish Khatri <khatri.kas@northeastern.edu>",
   "license": "MIT",
-  "homepage": "https://github.com/kashishkhatri/portfolio",
+  "homepage": "https://kashish-219.github.io/kashish_khatri_homepage/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/kashishkhatri/portfolio.git"
+    "url": "https://github.com/kashish-219/kashish_khatri_homepage.git"
   },
   "keywords": [
     "portfolio",

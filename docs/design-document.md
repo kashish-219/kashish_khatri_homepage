@@ -1,8 +1,7 @@
-# Portfolio Website Design Document
+# HomePage Website Design Document
 
 **Author:** Kashish Rahulbhai Khatri  
 **Course:** CS5610 Web Development  
-**Date:** January 2026
 
 ---
 
