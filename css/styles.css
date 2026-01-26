@@ -1203,12 +1203,7 @@ ul {
     text-align: center;
   }
   
-  .footer-links {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px 20px;
-  }
-
+  
 
 .footer-text {
   font-size: 0.75rem;
