@@ -1,4 +1,4 @@
-# Kashish Khatri - Portfolio Website
+# Kashish Khatri - Home Page
 
 ![Portfolio Preview](./images/screenshot.png)
 
