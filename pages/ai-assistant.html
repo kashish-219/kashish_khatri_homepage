@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Kashish Khatri" />
+    <meta
+      name="description"
+      content="AI-powered assistant page for Kashish Khatri's portfolio - Ask questions about skills, projects, and experience"
+    />
+    <meta name="generator" content="AI-Generated Page - Claude by Anthropic" />
+    <link rel="icon" type="image/png" href="../images/favicon.png" />
+    <title>AI Assistant | Kashish Khatri</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../css/styles.css" />
+    <style>
+      /* AI Page Specific Styles */
+      :root {
+        --ai-accent: #e63946;
+        --ai-bg: #000000;
+        --ai-card: #111111;
+        --ai-text: #ffffff;
+        --ai-muted: #888888;
+      }
+
+      .ai-page {
+        min-height: 100vh;
+        padding: 120px 0 60px;
+        display: flex;
+        flex-direction: column;
+        background: var(--ai-bg);
+      }
+
+      .ai-generated-notice {
+        text-align: center;
+        padding: 10px 20px;
+        background: rgba(230, 57, 70, 0.1);
+        border: 1px solid rgba(230, 57, 70, 0.3);
+        color: var(--ai-accent);
+        font-size: 0.75rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        margin-bottom: 30px;
+      }
+
+      .ai-header {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .ai-title {
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        font-weight: 900;
+        margin-bottom: 16px;
+        text-transform: uppercase;
+        color: var(--ai-accent);
+      }
+
+      .ai-subtitle {
+        font-size: 1.1rem;
+        color: var(--color-text-muted);
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      .ai-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background: rgba(127, 90, 240, 0.1);
+        border: 1px solid var(--color-primary);
+        border-radius: var(--radius-full);
+        font-size: 0.8rem;
+        color: var(--color-primary);
+        margin-bottom: 20px;
+      }
+
+      .ai-badge-dot {
+        width: 8px;
+        height: 8px;
+        background: var(--color-secondary);
+        border-radius: 50%;
+        animation: pulse 2s infinite;
+      }
+
+      /* Chat Container */
+      .chat-container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        max-width: 800px;
+        margin: 0 auto;
+        width: 100%;
+        background: var(--color-bg-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+      }
+
+      .chat-messages {
+        flex: 1;
+        padding: 24px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        min-height: 400px;
+        max-height: 500px;
+      }
+
+      .message {
+        display: flex;
+        gap: 12px;
+        animation: fadeInUp 0.3s ease;
+      }
+
+      .message.user {
+        flex-direction: row-reverse;
+      }
+
+      .message-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+
+      .message.assistant .message-avatar {
+        background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+        color: white;
+      }
+
+      .message.user .message-avatar {
+        background: var(--color-bg-light);
+        border: 1px solid var(--color-border);
+        color: var(--color-text-muted);
+      }
+
+      .message-content {
+        max-width: 70%;
+        padding: 14px 18px;
+        border-radius: var(--radius-md);
+        line-height: 1.6;
+      }
+
+      .message.assistant .message-content {
+        background: var(--color-bg-light);
+        border: 1px solid var(--color-border);
+        color: var(--color-text);
+      }
+
+      .message.user .message-content {
+        background: var(--color-primary);
+        color: white;
+      }
+
+      .message-content a {
+        color: var(--color-secondary);
+        text-decoration: underline;
+      }
+
+      .message.user .message-content a {
+        color: white;
+      }
+
+      /* Typing Indicator */
+      .typing-indicator {
+        display: flex;
+        gap: 4px;
+        padding: 16px 18px;
+      }
+
+      .typing-indicator span {
+        width: 8px;
+        height: 8px;
+        background: var(--color-text-subtle);
+        border-radius: 50%;
+        animation: typing 1.4s infinite;
+      }
+
+      .typing-indicator span:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+
+      .typing-indicator span:nth-child(3) {
+        animation-delay: 0.4s;
+      }
+
+      @keyframes typing {
+        0%,
+        60%,
+        100% {
+          transform: translateY(0);
+          opacity: 0.4;
+        }
+        30% {
+          transform: translateY(-8px);
+          opacity: 1;
+        }
+      }
+
+      /* Chat Input */
+      .chat-input-area {
+        padding: 20px 24px;
+        border-top: 1px solid var(--color-border);
+        background: var(--color-bg-light);
+      }
+
+      .chat-form {
+        display: flex;
+        gap: 12px;
+      }
+
+      .chat-input {
+        flex: 1;
+        padding: 14px 18px;
+        font-family: var(--font-main);
+        font-size: 0.95rem;
+        color: var(--color-text);
+        background: var(--color-bg-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+        outline: none;
+        transition: all var(--transition-fast);
+      }
+
+      .chat-input:focus {
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 3px rgba(127, 90, 240, 0.1);
+      }
+
+      .chat-send {
+        padding: 14px 24px;
+        background: var(--color-primary);
+        color: white;
+        border: none;
+        border-radius: var(--radius-md);
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 500;
+        transition: all var(--transition-fast);
+      }
+
+      .chat-send:hover {
+        background: var(--color-primary-light);
+        transform: translateY(-2px);
+      }
+
+      /* Suggested Questions */
+      .suggestions {
+        padding: 16px 24px;
+        border-top: 1px solid var(--color-border);
+        background: var(--color-bg);
+      }
+
+      .suggestions-title {
+        font-size: 0.8rem;
+        color: var(--color-text-subtle);
+        margin-bottom: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .suggestion-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .suggestion-chip {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+        color: var(--color-text-muted);
+        background: var(--color-bg-card);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-full);
+        cursor: pointer;
+        transition: all var(--transition-fast);
+      }
+
+      .suggestion-chip:hover {
+        color: var(--color-primary);
+        border-color: var(--color-primary);
+        background: rgba(127, 90, 240, 0.05);
+      }
+
+      /* Back Link */
+      .back-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 30px;
+        color: var(--color-text-muted);
+        font-size: 0.9rem;
+        transition: color var(--transition-fast);
+      }
+
+      .back-link:hover {
+        color: var(--color-primary);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .chat-messages {
+          min-height: 300px;
+        }
+
+        .message-content {
+          max-width: 85%;
+        }
+
+        .chat-send span {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Background -->
+    <div class="bg-gradient" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header class="header scrolled">
+      <nav class="nav container">
+        <a href="../index.html" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">KK</span>
+          <span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <a href="./resume.html" class="nav-cta">Resume</a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main class="ai-page">
+      <div class="container">
+        <!-- AI Generated Notice -->
+        <div class="ai-generated-notice">
+          ⚡ This page was generated with AI assistance (Claude by Anthropic)
+        </div>
+
+        <!-- Header -->
+        <header class="ai-header">
+          <div class="ai-badge">
+            <span class="ai-badge-dot"></span>
+            AI-Powered
+          </div>
+          <h1 class="ai-title">Ask Me Anything</h1>
+          <p class="ai-subtitle">
+            Have questions about my skills, projects, or experience? Ask away! This AI assistant
+            knows everything about Kashish Khatri.
+          </p>
+        </header>
+
+        <!-- Chat Interface -->
+        <div class="chat-container">
+          <div class="chat-messages" id="chatMessages">
+            <div class="message assistant">
+              <div class="message-avatar">KK</div>
+              <div class="message-content">
+                Hi! 👋 I'm an AI assistant that can answer questions about Kashish Khatri's
+                portfolio, skills, projects, and experience. What would you like to know?
+              </div>
+            </div>
+          </div>
+
+          <div class="suggestions">
+            <p class="suggestions-title">Try asking:</p>
+            <div class="suggestion-chips">
+              <button class="suggestion-chip" data-question="What are your main skills?">
+                What are your main skills?
+              </button>
+              <button class="suggestion-chip" data-question="Tell me about MedBuddy">
+                Tell me about MedBuddy
+              </button>
+              <button class="suggestion-chip" data-question="What's your work experience?">
+                What's your work experience?
+              </button>
+              <button class="suggestion-chip" data-question="Are you available for internships?">
+                Available for internships?
+              </button>
+            </div>
+          </div>
+
+          <div class="chat-input-area">
+            <form class="chat-form" id="chatForm">
+              <input
+                type="text"
+                class="chat-input"
+                id="chatInput"
+                placeholder="Type your question..."
+                autocomplete="off"
+                required
+              />
+              <button type="submit" class="chat-send">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                </svg>
+                <span>Send</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Back Link -->
+        <a href="../index.html" class="back-link">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          Back to Portfolio
+        </a>
+      </div>
+    </main>
+
+    <script type="module">
+      /**
+       * AI Assistant Page Script
+       * This page was AI-generated
+       *
+       * @author Kashish Khatri (generated with Claude AI assistance)
+       */
+
+      // Knowledge base about Kashish Khatri
+      const knowledgeBase = {
+        skills: {
+          keywords: [
+            "skill",
+            "technology",
+            "tech",
+            "know",
+            "programming",
+            "language",
+            "framework",
+            "database",
+            "tool",
+          ],
+          response: `I'm proficient in multiple technologies:\n\n**Languages:** Java, Python, C, C++, JavaScript, VB.NET\n**Web:** React.js, Django REST, HTML, CSS, jQuery, ASP.NET\n**Databases:** PostgreSQL, MySQL, Oracle\n**ML/AI:** TensorFlow, Keras, CNN, Azure AI Services\n**Tools:** Git, Linux, Cloud services\n\nI have certifications in Advanced Learning Algorithms and Supervised Machine Learning from Coursera!`,
+        },
+
+        medbuddy: {
+          keywords: ["medbuddy", "healthcare", "medical", "prescription", "azure"],
+          response: `**MedBuddy** is my healthcare prescription management platform that I built for the Microsoft Imagine Cup 2026!\n\n🏥 Key Features:\n- Integrated 6 Azure AI services (Computer Vision, OpenAI, Speech, Maps, Communication, Translator)\n- Reduced manual prescription entry by 80% through OCR\n- Supports 5 user roles: patients, doctors, pharmacies, labs, admin\n- Real-time translation in 10+ languages\n\nTech Stack: Django REST Framework + React.js + PostgreSQL`,
+        },
+
+        videogen: {
+          keywords: ["videogen", "video", "ai video", "stability"],
+          response: `**VideoGen.AI** is my AI-powered video generation platform!\n\n🎬 Highlights:\n- Creates videos in under 90 seconds (was hours before!)\n- Uses Stability AI's SDXL and Stable Video Diffusion models\n- 95% API reliability with smart rate limiting\n- Beautiful glassmorphism UI with 3 motion intensity levels\n\nBuilt with Flask + Replicate API. Check it out on my GitHub!`,
+        },
+
+        experience: {
+          keywords: ["experience", "work", "job", "intern", "silver touch", "company"],
+          response: `I worked as a **Software Developer Intern** at Silver Touch Technologies (Jun 2024 - Apr 2025) in India.\n\n📊 My Impact:\n- **40% faster** content search (Book-E-Pedia project)\n- **25% boost** in user engagement\n- **50% faster** report preparation with Customer Insights Dashboard\n- **100% digital** analytics with CSV/PDF exports\n\nI worked with React.js, Django REST, and PostgreSQL!`,
+        },
+
+        education: {
+          keywords: [
+            "education",
+            "study",
+            "degree",
+            "university",
+            "college",
+            "school",
+            "northeastern",
+            "xavier",
+          ],
+          response: `📚 **Education:**\n\n**Northeastern University** (2025-2027)\n- MS in Computer Science, GPA: 3.33/4.0\n- Khoury College of Computer Sciences, Boston\n- Courses: Algorithms, ML, Databases, Program Design\n\n**St. Xavier's College** (Graduated 2025)\n- BCA, GPA: 8.98/10.0\n- Graduated in the **top 3%** of my class!`,
+        },
+
+        available: {
+          keywords: ["available", "internship", "hire", "job", "looking", "summer", "2026"],
+          response: `Yes! I'm actively looking for **Summer 2026 internship opportunities**! 🎯\n\n📧 Email: khatri.kas@northeastern.edu\n📱 Phone: +1 (617) 375-9210\n📍 Location: Boston, MA\n\nI'd love to discuss how I can contribute to your team. Feel free to reach out through my contact page or email me directly!`,
+        },
+
+        projects: {
+          keywords: ["project", "portfolio", "built", "create", "work on"],
+          response: `Here are my featured projects:\n\n1. **MedBuddy** - Healthcare platform with 6 Azure AI services\n2. **VideoGen.AI** - AI video generation in 90 seconds\n3. **Book-E-Pedia** - Digital library with 40% faster search\n4. **Skin Disease ML** - CNN model with 87.6% accuracy\n\nEach project showcases different skills from full-stack to ML. Want details on any specific one?`,
+        },
+
+        contact: {
+          keywords: ["contact", "reach", "email", "phone", "linkedin", "github", "connect"],
+          response: `📬 **Contact Information:**\n\n- 📧 Email: khatri.kas@northeastern.edu\n- 📱 Phone: +1 (617) 375-9210\n- 📍 Location: Boston, MA 02215\n- 💼 LinkedIn: linkedin.com/in/kashishkhatri\n- 💻 GitHub: github.com/kashishkhatri\n\nFeel free to reach out anytime!`,
+        },
+
+        ml: {
+          keywords: ["machine learning", "ml", "ai", "skin disease", "cnn", "neural", "tensorflow"],
+          response: `I'm passionate about ML/AI! Here's my experience:\n\n🧠 **Skin Disease Prediction Model:**\n- Built CNN with Softmax achieving **87.6% accuracy**\n- Created dataset of 5,000+ images via web scraping\n- Used TensorFlow and Keras\n\n🤖 **Other AI Work:**\n- Integrated Azure AI services (Computer Vision, OpenAI)\n- Built AI video generation pipeline with Stability AI\n\nI'm certified in Advanced Learning Algorithms and Supervised ML!`,
+        },
+
+        hello: {
+          keywords: ["hello", "hi", "hey", "greetings", "howdy"],
+          response: `Hey there! 👋 Great to meet you! I'm here to help you learn about Kashish Khatri's portfolio.\n\nFeel free to ask about:\n- Skills & Technologies\n- Projects (MedBuddy, VideoGen.AI, etc.)\n- Work Experience\n- Education\n- Contact Information\n\nWhat would you like to know?`,
+        },
+      };
+
+      // Default response
+      const defaultResponse = `That's a great question! While I might not have specific info on that, here's what I can tell you about:\n\n- **Skills:** Programming languages, frameworks, tools\n- **Projects:** MedBuddy, VideoGen.AI, Book-E-Pedia, ML research\n- **Experience:** Silver Touch Technologies internship\n- **Education:** Northeastern & St. Xavier's College\n- **Contact:** How to reach Kashish\n\nTry asking about any of these topics!`;
+
+      /**
+       * Find the best matching response for a query
+       * @param {string} query - User's question
+       * @returns {string} Response text
+       */
+      const findResponse = (query) => {
+        const lowerQuery = query.toLowerCase();
+
+        for (const [key, data] of Object.entries(knowledgeBase)) {
+          if (data.keywords.some((keyword) => lowerQuery.includes(keyword))) {
+            return data.response;
+          }
+        }
+
+        return defaultResponse;
+      };
+
+      /**
+       * Add a message to the chat
+       * @param {string} text - Message text
+       * @param {string} type - 'user' or 'assistant'
+       */
+      const addMessage = (text, type) => {
+        const messagesContainer = document.getElementById("chatMessages");
+        const messageDiv = document.createElement("div");
+        messageDiv.className = `message ${type}`;
+
+        // Convert markdown-like formatting
+        const formattedText = text
+          .replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>")
+          .replace(/\n/g, "<br>");
+
+        messageDiv.innerHTML = `
+          <div class="message-avatar">${type === "user" ? "You" : "KK"}</div>
+          <div class="message-content">${formattedText}</div>
+        `;
+
+        messagesContainer.appendChild(messageDiv);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+      };
+
+      /**
+       * Show typing indicator
+       */
+      const showTyping = () => {
+        const messagesContainer = document.getElementById("chatMessages");
+        const typingDiv = document.createElement("div");
+        typingDiv.className = "message assistant";
+        typingDiv.id = "typing-indicator";
+        typingDiv.innerHTML = `
+          <div class="message-avatar">KK</div>
+          <div class="message-content typing-indicator">
+            <span></span><span></span><span></span>
+          </div>
+        `;
+        messagesContainer.appendChild(typingDiv);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+      };
+
+      /**
+       * Remove typing indicator
+       */
+      const hideTyping = () => {
+        const typing = document.getElementById("typing-indicator");
+        if (typing) typing.remove();
+      };
+
+      /**
+       * Handle form submission
+       * @param {Event} event - Submit event
+       */
+      const handleSubmit = async (event) => {
+        event.preventDefault();
+
+        const input = document.getElementById("chatInput");
+        const question = input.value.trim();
+
+        if (!question) return;
+
+        // Add user message
+        addMessage(question, "user");
+        input.value = "";
+
+        // Show typing indicator
+        showTyping();
+
+        // Simulate AI thinking delay
+        await new Promise((resolve) => setTimeout(resolve, 800 + Math.random() * 700));
+
+        // Hide typing and add response
+        hideTyping();
+        const response = findResponse(question);
+        addMessage(response, "assistant");
+      };
+
+      /**
+       * Handle suggestion chip click
+       * @param {Event} event - Click event
+       */
+      const handleSuggestionClick = (event) => {
+        const question = event.target.dataset.question;
+        if (question) {
+          document.getElementById("chatInput").value = question;
+          document.getElementById("chatForm").dispatchEvent(new Event("submit"));
+        }
+      };
+
+      // Initialize
+      document.getElementById("chatForm").addEventListener("submit", handleSubmit);
+
+      document.querySelectorAll(".suggestion-chip").forEach((chip) => {
+        chip.addEventListener("click", handleSuggestionClick);
+      });
+
+      // Mobile menu toggle
+      const navToggle = document.getElementById("navToggle");
+      const navMenu = document.getElementById("navMenu");
+
+      if (navToggle && navMenu) {
+        navToggle.addEventListener("click", () => {
+          navToggle.classList.toggle("active");
+          navMenu.classList.toggle("active");
+        });
+      }
+    </script>
+  </body>
+</html>

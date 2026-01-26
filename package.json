@@ -1,0 +1,29 @@
+{
+  "name": "kashish-khatri-portfolio",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal portfolio website for Kashish Khatri - MS Computer Science student at Northeastern University",
+  "author": "Kashish Khatri <khatri.kas@northeastern.edu>",
+  "license": "MIT",
+  "homepage": "https://github.com/kashishkhatri/portfolio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kashishkhatri/portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "northeastern-university",
+    "cs5610",
+    "web-development"
+  ],
+  "scripts": {
+    "format": "prettier --write .",
+    "lint": "eslint js/**/*.js",
+    "validate": "echo 'Visit https://validator.w3.org to validate HTML'"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
+  }
+}

@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Kashish Khatri" />
+    <meta
+      name="description"
+      content="Kashish Khatri's Resume - MS Computer Science at Northeastern University"
+    />
+    <link rel="icon" type="image/png" href="../images/favicon.png" />
+    <title>Resume | Kashish Khatri</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../css/styles.css" />
+
+    <!-- Resume-specific styles -->
+    <style>
+      .resume-page {
+        padding: 150px 0 100px;
+        min-height: 100vh;
+      }
+
+      .resume-header {
+        text-align: center;
+        margin-bottom: 60px;
+        padding-bottom: 40px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .resume-name {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        font-weight: 900;
+        text-transform: uppercase;
+        margin-bottom: 25px;
+        letter-spacing: -0.02em;
+      }
+
+      .resume-name .accent {
+        color: var(--accent);
+      }
+
+      .resume-contact {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+        margin-bottom: 20px;
+      }
+
+      .resume-contact-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        transition: color 0.2s ease;
+      }
+
+      .resume-contact-item:hover {
+        color: var(--accent);
+      }
+
+      .resume-contact-item svg {
+        flex-shrink: 0;
+      }
+
+      .resume-availability {
+        color: var(--accent);
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 30px;
+      }
+
+      .resume-download {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 35px;
+        background: var(--accent);
+        color: white;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        transition: background 0.2s ease;
+      }
+
+      .resume-download:hover {
+        background: var(--accent-dark);
+      }
+
+      .resume-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+      }
+
+      .resume-section {
+        margin-bottom: 50px;
+      }
+
+      .resume-section-title {
+        font-size: 1rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 25px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--accent);
+        letter-spacing: 0.15em;
+      }
+
+      .resume-item {
+        margin-bottom: 25px;
+      }
+
+      .resume-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .resume-item-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 8px;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .resume-item-title {
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--text-primary);
+      }
+
+      .resume-item-subtitle {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        margin-bottom: 8px;
+        font-style: italic;
+      }
+
+      .resume-item-date {
+        font-size: 0.75rem;
+        color: var(--text-muted);
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+      }
+
+      .resume-item-description {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        line-height: 1.7;
+      }
+
+      .resume-bullets {
+        list-style: none;
+        padding: 0;
+        margin: 10px 0 0 0;
+      }
+
+      .resume-bullets li {
+        position: relative;
+        padding-left: 18px;
+        margin-bottom: 8px;
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        line-height: 1.6;
+      }
+
+      .resume-bullets li::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+        font-weight: bold;
+      }
+
+      .skills-row {
+        margin-bottom: 15px;
+      }
+
+      .skills-row-label {
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin-bottom: 8px;
+      }
+
+      .skills-row-items {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        line-height: 1.6;
+      }
+
+      .skills-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 8px;
+      }
+
+      .skill-tag {
+        font-size: 0.7rem;
+        padding: 6px 12px;
+        background: rgba(230, 57, 70, 0.1);
+        color: var(--accent);
+        letter-spacing: 0.05em;
+      }
+
+      @media (max-width: 900px) {
+        .resume-content {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .resume-contact {
+          flex-direction: column;
+          align-items: center;
+          gap: 12px;
+        }
+
+        .resume-item-header {
+          flex-direction: column;
+          gap: 5px;
+        }
+      }
+
+      @media print {
+        body {
+          background: white !important;
+          color: black !important;
+        }
+
+        .header {
+          display: none !important;
+        }
+
+        .resume-page {
+          padding: 20px !important;
+        }
+
+        .resume-download {
+          display: none !important;
+        }
+
+        .resume-name .accent {
+          color: #e63946 !important;
+        }
+
+        .resume-section-title {
+          color: #e63946 !important;
+          border-color: #e63946 !important;
+        }
+
+        .skill-tag {
+          background: #f0f0f0 !important;
+          color: #333 !important;
+        }
+
+        * {
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header scrolled">
+      <nav class="nav container">
+        <a href="../index.html" class="nav-logo">KASHISH KHATRI</a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="../index.html#about" class="nav-link">About</a></li>
+          <li><a href="../index.html#education" class="nav-link">Education</a></li>
+          <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
+          <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+          <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+          <li><a href="./resume.html" class="nav-link">Resume</a></li>
+          <li><a href="../pages/ai-assistant.html" class="nav-link">AI Assistant</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main class="resume-page">
+      <div class="container">
+        <!-- Resume Header -->
+        <header class="resume-header">
+          <h1 class="resume-name"><span class="accent">Kashish</span> Khatri</h1>
+          <div class="resume-contact">
+            <a href="mailto:khatri.kas@northeastern.edu" class="resume-contact-item">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+              khatri.kas@northeastern.edu
+            </a>
+            <a
+              href="https://www.linkedin.com/in/kashish-khatri-b5a762271/"
+              class="resume-contact-item"
+              target="_blank"
+              rel="noopener"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+              LinkedIn
+            </a>
+            <span class="resume-contact-item">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Boston, Massachusetts, 02215
+            </span>
+            <a href="tel:+16173759210" class="resume-contact-item">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"
+                />
+              </svg>
+              +1 (617) 375-9210
+            </a>
+          </div>
+          <p class="resume-availability">Available: Summer 2026</p>
+          <a href="../images/Kashish_Khatri_Resume.pdf" class="resume-download" download>
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3" />
+            </svg>
+            Download PDF Resume
+          </a>
+        </header>
+
+        <!-- Resume Content -->
+        <div class="resume-content">
+          <!-- Left Column -->
+          <div>
+            <!-- Education -->
+            <section class="resume-section">
+              <h2 class="resume-section-title">Education</h2>
+
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <h3 class="resume-item-title">Northeastern University, Boston, MA</h3>
+                  <span class="resume-item-date">Sept 2025 – Present</span>
+                </div>
+                <p class="resume-item-subtitle">
+                  Khoury College of Computer Sciences | Expected graduation: May 2027
+                </p>
+                <p class="resume-item-description">
+                  <strong>Master of Science in Computer Science</strong> | GPA: 3.33/4.0<br />
+                  Related courses: Programming Design Paradigm, Algorithms, Databases, Machine
+                  Learning
+                </p>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <h3 class="resume-item-title">St. Xavier's College, Ahmedabad, India</h3>
+                  <span class="resume-item-date">Apr 2025</span>
+                </div>
+                <p class="resume-item-description">
+                  <strong>Bachelor of Computer Applications (BCA)</strong> | GPA: 8.98/10.0 (Top
+                  3%)<br />
+                  Related courses: Data Structures, Java, Python, Algorithms, Operating Systems,
+                  Databases, Web Development
+                </p>
+              </div>
+            </section>
+
+            <!-- Technical Knowledge -->
+            <section class="resume-section">
+              <h2 class="resume-section-title">Technical Knowledge</h2>
+
+              <div class="skills-row">
+                <div class="skills-row-label">Languages</div>
+                <div class="skills-row-items">Java, Python, C, C++, JavaScript, VB.NET</div>
+              </div>
+
+              <div class="skills-row">
+                <div class="skills-row-label">Databases</div>
+                <div class="skills-row-items">MySQL, PostgreSQL, Oracle, Microsoft Access</div>
+              </div>
+
+              <div class="skills-row">
+                <div class="skills-row-label">Web Technologies</div>
+                <div class="skills-row-items">
+                  HTML, CSS, React.js, Django REST Framework, jQuery, ASP.NET
+                </div>
+              </div>
+
+              <div class="skills-row">
+                <div class="skills-row-label">Tools & Frameworks</div>
+                <div class="skills-row-items">
+                  TensorFlow, Keras, CNN, Git, Linux, Windows, macOS
+                </div>
+              </div>
+
+              <div class="skills-row">
+                <div class="skills-row-label">Certifications</div>
+                <div class="skills-row-items">
+                  Advanced Learning Algorithms (Coursera), Supervised Machine Learning: Regression
+                  and Classification (Coursera), Python and Django Full Stack Web Development
+                  (Udemy)
+                </div>
+              </div>
+            </section>
+
+            <!-- Work Experience -->
+            <section class="resume-section">
+              <h2 class="resume-section-title">Work Experience</h2>
+
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <h3 class="resume-item-title">Silver Touch Technologies, Ahmedabad, India</h3>
+                  <span class="resume-item-date">Jun 2024 – Apr 2025</span>
+                </div>
+                <p class="resume-item-subtitle">Software Developer Intern</p>
+                <ul class="resume-bullets">
+                  <li>
+                    Achieved 40% reduction in content search time by developing Book-E-Pedia using
+                    React.js, Django REST, and PostgreSQL, improving platform usability.
+                  </li>
+                  <li>
+                    Boosted user engagement by 25% by integrating four media formats (physical
+                    books, audiobooks, e-books, and video books) into a single responsive interface.
+                  </li>
+                  <li>
+                    Delivered 50% faster report preparation through a Customer Insights Dashboard
+                    built with React.js, Django REST, and PostgreSQL to visualize orders and track
+                    customer trends.
+                  </li>
+                  <li>
+                    Enabled 100% digital analytics distribution by implementing CSV and PDF export
+                    functionality using PapaParse and jsPDF, automating report generation.
+                  </li>
+                </ul>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column -->
+          <div>
+            <!-- Projects -->
+            <section class="resume-section">
+              <h2 class="resume-section-title">Projects</h2>
+
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <h3 class="resume-item-title">
+                    MedBuddy, Healthcare Prescription Management Platform
+                  </h3>
+                  <span class="resume-item-date">Jan 2026</span>
+                </div>
+                <ul class="resume-bullets">
+                  <li>
+                    Integrated 6 Azure AI services (Computer Vision, OpenAI, Speech, Maps,
+                    Communication Services, Translator) into a full-stack healthcare platform built
+                    with Django REST Framework and React.js.
+                  </li>
+                  <li>
+                    Reduced manual prescription entry by 80% through Azure Computer Vision OCR and
+                    OpenAI-powered drug interaction analysis, improving medication safety for
+                    patients and pharmacies.
+                  </li>
+                  <li>
+                    Supported 5 distinct user roles (patients, doctors, pharmacies, laboratories,
+                    admin) with automated medication reminders, lab report processing, and real-time
+                    translation across 10+ languages.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <h3 class="resume-item-title">
+                    VideoGen.AI, AI-Powered Video Generation Platform
+                  </h3>
+                  <span class="resume-item-date">Nov 2025</span>
+                </div>
+                <ul class="resume-bullets">
+                  <li>
+                    Reduced video creation time from hours to under 90 seconds by building a
+                    two-stage AI pipeline using Stability AI's SDXL and Stable Video Diffusion
+                    models via Replicate API.
+                  </li>
+                  <li>
+                    Achieved 95% API reliability by implementing intelligent rate limiting with
+                    exponential backoff retry logic, handling 100+ daily generation requests.
+                  </li>
+                  <li>
+                    Designed responsive glassmorphism UI supporting 3 motion intensity levels,
+                    real-time progress tracking, and generation history for improved user
+                    experience.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <h3 class="resume-item-title">
+                    Skin Disease Prediction Model, Machine Learning Research
+                  </h3>
+                  <span class="resume-item-date">Jan 2025</span>
+                </div>
+                <ul class="resume-bullets">
+                  <li>
+                    Conducted research on skin disease prediction using Convolutional Neural
+                    Networks (CNN) and Softmax, achieving an accuracy of 87.6% through extensive
+                    training and validation on a custom-built dataset.
+                  </li>
+                  <li>
+                    Collected and cleaned over 5,000 images via web scraping to create a
+                    high-quality dataset, significantly improving model performance.
+                  </li>
+                </ul>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-links">
+            <a href="../index.html" class="footer-link">Home</a>
+            <a href="./ai-assistant.html" class="footer-link">AI Assistant</a>
+            <a
+              href="https://www.linkedin.com/in/kashish-khatri-b5a762271/"
+              class="footer-link"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/kashish-219"
+              class="footer-link"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </div>
+          <p class="footer-text">© 2026 Kashish Khatri. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Navigation Script -->
+    <script>
+      const navToggle = document.getElementById("navToggle");
+      const navMenu = document.getElementById("navMenu");
+
+      if (navToggle && navMenu) {
+        navToggle.addEventListener("click", () => {
+          navMenu.classList.toggle("active");
+          navToggle.setAttribute("aria-expanded", navMenu.classList.contains("active"));
+        });
+      }
+    </script>
+  </body>
+</html>

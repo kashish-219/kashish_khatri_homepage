@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Kashish Khatri" />
+    <meta
+      name="description"
+      content="Kashish Khatri - Software Developer & MS Computer Science student at Northeastern University. Full-stack development, AI/ML, and innovative solutions."
+    />
+    <meta
+      name="keywords"
+      content="Kashish Khatri, Software Developer, Full Stack, React, Django, Machine Learning, Northeastern University"
+    />
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <title>Kashish Khatri | Software Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#hero" class="nav-logo">KASHISH KHATRI</a>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="./pages/resume.html" class="nav-link">Resume</a></li>
+          <li><a href="./pages/ai-assistant.html" class="nav-link">AI Assistant</a></li>
+        </ul>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+          <span class="toggle-line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ============================================
+           HERO SECTION
+           ============================================ -->
+      <section class="hero" id="hero">
+        <div class="hero-motion-text" aria-hidden="true">
+          PORTFOLIO PORTFOLIO PORTFOLIO PORTFOLIO
+        </div>
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">
+                <span class="accent">Hello,</span>
+                <span class="accent">I'm</span>
+                <span>Kashish</span>
+                <span>Khatri</span>
+              </h1>
+              <p class="hero-description">
+                I am Masters of Science in Computer Science student at Northeastern University's
+                Khoury College. Full-stack developer with expertise in React.js, Django REST
+                Framework, and Machine Learning. Previously Software Developer Intern at Silver
+                Touch Technologies.
+              </p>
+              <div class="hero-info">
+                <a href="mailto:khatri.kas@northeastern.edu">khatri.kas@northeastern.edu</a>
+                <a
+                  href="https://www.linkedin.com/in/kashish-khatri-b5a762271/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+                <span>Boston, MA 02215</span>
+              </div>
+            </div>
+            <div class="hero-visual">
+              <div class="hero-image-wrapper">
+                <div class="hero-image-circle"></div>
+                <!-- UPLOAD: profile.jpg (400x500px) - Your professional headshot -->
+                <img
+                  src="./images/profile.jpg"
+                  alt="Kashish Khatri - Software Developer"
+                  class="hero-image"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           ABOUT SECTION
+           ============================================ -->
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-visual reveal">
+              <div class="about-image-wrapper">
+                <div class="about-image-circle"></div>
+                <!-- UPLOAD: about.jpg (450x560px) - Casual professional photo -->
+                <img src="./images/about.jpg" alt="Kashish Khatri working" class="about-image" />
+              </div>
+            </div>
+            <div class="about-content reveal reveal-delay-2">
+              <p class="section-label">About Me</p>
+              <h2 class="section-title">
+                <span class="accent">Building</span>
+                <span>Digital</span>
+                <span>Experiences</span>
+              </h2>
+              <p class="about-text">
+                I'm a passionate software developer pursuing my Master's in Computer Science at
+                Northeastern University's Khoury College. With hands-on experience as a Software
+                Developer Intern at Silver Touch Technologies, I specialize in building scalable
+                full-stack applications using React.js and Django REST Framework.
+              </p>
+              <p class="about-text">
+                My work ranges from healthcare platforms integrating 6 Azure AI services to machine
+                learning research achieving 87.6% accuracy in skin disease prediction. I graduated
+                in the Top 3% from St. Xavier's College with a BCA degree and hold certifications in
+                Machine Learning and Full Stack Development.
+              </p>
+              <div class="about-stats">
+                <div class="stat-item">
+                  <div class="stat-number">3.33</div>
+                  <div class="stat-label">GPA at NEU</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">87.6%</div>
+                  <div class="stat-label">ML Accuracy</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number">Top 3%</div>
+                  <div class="stat-label">BCA Graduate</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           EDUCATION SECTION
+           ============================================ -->
+      <section class="education" id="education">
+        <div class="container">
+          <div class="education-grid">
+            <div class="education-visual reveal">
+              <div class="education-image-wrapper">
+                <div class="education-image-circle"></div>
+                <img
+                  src="./images/education.jpg"
+                  alt="Kashish Khatri - Student"
+                  class="education-image"
+                />
+              </div>
+            </div>
+            <div class="education-content reveal reveal-delay-2">
+              <p class="section-label">Background</p>
+              <h2 class="section-title">
+                <span class="accent">My</span>
+                <span>Education</span>
+              </h2>
+              <div class="education-list">
+                <div class="education-item">
+                  <div class="education-header">
+                    <span class="education-school">Northeastern University, Boston, MA</span>
+                    <span class="education-date">(Sept 2025 - Present)</span>
+                  </div>
+                  <p class="education-degree">
+                    <strong>Master of Science in Computer Science</strong> | GPA: 3.33/4.0<br />
+                    Khoury College of Computer Sciences<br />
+                    <em>Related courses:</em> Programming Design Paradigm, Algorithms, Databases,
+                    Machine Learning
+                  </p>
+                </div>
+                <div class="education-item">
+                  <div class="education-header">
+                    <span class="education-school">St. Xavier's College, Ahmedabad, India</span>
+                    <span class="education-date">(Aug 2022 - Apr 2025)</span>
+                  </div>
+                  <p class="education-degree">
+                    <strong>Bachelor of Computer Applications (BCA)</strong> | GPA: 8.98/10.0 (Top
+                    3%)<br />
+                    <em>Related courses:</em> Data Structures, Java, Python, Algorithms, Operating
+                    Systems, Databases, Web Development
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           EXPERIENCE SECTION
+           ============================================ -->
+      <section class="experience" id="experience">
+        <div class="container">
+          <div class="experience-header reveal">
+            <div class="experience-title-wrapper">
+              <p class="section-label">Career</p>
+              <h2 class="section-title">
+                <span class="accent">Work</span>
+                <span>Experience</span>
+              </h2>
+            </div>
+          </div>
+          <div class="experience-list">
+            <article class="experience-item reveal">
+              <div class="experience-meta">
+                <h3 class="experience-company">Silver Touch Technologies</h3>
+                <p class="experience-location">Ahmedabad, India</p>
+              </div>
+              <div class="experience-details">
+                <h3>Software Developer Intern</h3>
+                <p class="experience-description">
+                  Developed full-stack web applications using React.js, Django REST Framework, and
+                  PostgreSQL. Built Book-E-Pedia, a digital library platform, and a Customer
+                  Insights Dashboard for visualizing orders and tracking customer trends.
+                </p>
+                <ul class="experience-bullets">
+                  <li>
+                    Achieved <strong>40% reduction</strong> in content search time by developing
+                    Book-E-Pedia using React.js, Django REST, and PostgreSQL
+                  </li>
+                  <li>
+                    Boosted user engagement by <strong>25%</strong> by integrating four media
+                    formats (physical books, audiobooks, e-books, video books) into a single
+                    responsive interface
+                  </li>
+                  <li>
+                    Delivered <strong>50% faster</strong> report preparation through a Customer
+                    Insights Dashboard
+                  </li>
+                  <li>
+                    Enabled <strong>100% digital</strong> analytics distribution by implementing CSV
+                    and PDF export using PapaParse and jsPDF
+                  </li>
+                </ul>
+                <div class="experience-achievements">
+                  <span class="achievement-tag">React.js</span>
+                  <span class="achievement-tag">Django REST</span>
+                  <span class="achievement-tag">PostgreSQL</span>
+                  <span class="achievement-tag">PapaParse</span>
+                  <span class="achievement-tag">jsPDF</span>
+                </div>
+              </div>
+              <div class="experience-period">Jun 2024 - Apr 2025</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           PROJECTS SECTION
+           ============================================ -->
+      <section class="projects" id="projects">
+        <div class="container">
+          <div class="projects-header reveal">
+            <p class="section-label">Portfolio</p>
+            <h2 class="section-title">
+              <span class="accent">Featured</span>
+              <span>Projects</span>
+            </h2>
+          </div>
+          <div class="projects-grid">
+            <!-- Featured Project: MedBuddy -->
+            <article class="project-card featured reveal">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/medbuddy.jpg (800x500px) -->
+                <img
+                  src="./images/projects/medbuddy.jpg"
+                  alt="MedBuddy Healthcare Platform"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://medbuddy-frontend-prod.purplehill-994094c4.centralus.azurecontainerapps.io/register"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Demo"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Healthcare • Jan 2026</span>
+                <h3 class="project-title">
+                  MedBuddy - Healthcare Prescription Management Platform
+                </h3>
+                <p class="project-description">
+                  Integrated <strong>6 Azure AI services</strong> (Computer Vision, OpenAI, Speech,
+                  Maps, Communication Services, Translator) into a full-stack healthcare platform
+                  built with Django REST Framework and React.js. Reduced manual prescription entry
+                  by 80% through Azure Computer Vision OCR and OpenAI-powered drug interaction
+                  analysis.
+                </p>
+                <ul class="project-highlights">
+                  <li>
+                    Supports <strong>5 distinct user roles</strong>: patients, doctors, pharmacies,
+                    laboratories, admin
+                  </li>
+                  <li>Automated medication reminders and lab report processing</li>
+                  <li>Real-time translation across <strong>10+ languages</strong></li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">Django REST</span>
+                  <span class="tech-tag">React.js</span>
+                  <span class="tech-tag">Azure Computer Vision</span>
+                  <span class="tech-tag">Azure OpenAI</span>
+                  <span class="tech-tag">Azure Speech</span>
+                  <span class="tech-tag">Azure Translator</span>
+                </div>
+                <div class="project-metrics">
+                  <div class="metric">
+                    <span class="metric-value">80%</span>
+                    <span class="metric-label">Less Manual Entry</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">6</span>
+                    <span class="metric-label">Azure AI Services</span>
+                  </div>
+                  <div class="metric">
+                    <span class="metric-value">5</span>
+                    <span class="metric-label">User Roles</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project: VideoGen.AI -->
+            <article class="project-card reveal reveal-delay-1">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/videogen.jpg (800x500px) -->
+                <img
+                  src="./images/projects/videogen.jpg"
+                  alt="VideoGen.AI Platform"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/VideoGen_AI"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">AI Project • Nov 2025</span>
+                <h3 class="project-title">VideoGen.AI - AI-Powered Video Generation</h3>
+                <p class="project-description">
+                  Reduced video creation time from hours to <strong>under 90 seconds</strong> by
+                  building a two-stage AI pipeline using Stability AI's SDXL and Stable Video
+                  Diffusion models via Replicate API. Achieved
+                  <strong>95% API reliability</strong> with intelligent rate limiting and
+                  exponential backoff retry logic.
+                </p>
+                <ul class="project-highlights">
+                  <li>Handles <strong>100+ daily generation requests</strong></li>
+                  <li>Responsive glassmorphism UI with 3 motion intensity levels</li>
+                  <li>Real-time progress tracking and generation history</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">Stability AI SDXL</span>
+                  <span class="tech-tag">Stable Video Diffusion</span>
+                  <span class="tech-tag">Replicate API</span>
+                  <span class="tech-tag">Flask</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project: Skin Disease Prediction -->
+            <article class="project-card reveal reveal-delay-2">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/skinml.jpg (800x500px) -->
+                <img
+                  src="./images/projects/skinml.jpg"
+                  alt="Skin Disease Prediction Model"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://www.ijaresm.com/uploaded_files/document_file/Kashish_KhatriKiUH.pdf"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Demo"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Machine Learning Research • Jan 2025</span>
+                <h3 class="project-title">Skin Disease Prediction Model</h3>
+                <p class="project-description">
+                  Conducted research on skin disease prediction using
+                  <strong>Convolutional Neural Networks (CNN)</strong> and Softmax, achieving an
+                  accuracy of <strong>87.6%</strong> through extensive training and validation on a
+                  custom-built dataset.
+                </p>
+                <ul class="project-highlights">
+                  <li>Collected and cleaned <strong>over 5,000 images</strong> via web scraping</li>
+                  <li>Created high-quality custom dataset for training</li>
+                  <li>Significantly improved model performance through data preprocessing</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">TensorFlow</span>
+                  <span class="tech-tag">Keras</span>
+                  <span class="tech-tag">CNN</span>
+                  <span class="tech-tag">Softmax</span>
+                  <span class="tech-tag">Python</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project: Book-E-Pedia (from internship) -->
+            <article class="project-card reveal reveal-delay-3">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/bookepedia.jpg (800x500px) -->
+                <img
+                  src="./images/projects/bookepedia.jpg"
+                  alt="Book-E-Pedia Platform"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/book-e-pedia"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Full Stack • Silver Touch • 2024</span>
+                <h3 class="project-title">Book-E-Pedia - Digital Library Platform</h3>
+                <p class="project-description">
+                  Built during internship at Silver Touch Technologies. A digital library platform
+                  integrating <strong>4 media formats</strong> (physical books, audiobooks, e-books,
+                  and video books) into a single responsive interface.
+                </p>
+                <ul class="project-highlights">
+                  <li><strong>40% reduction</strong> in content search time</li>
+                  <li><strong>25% increase</strong> in user engagement</li>
+                  <li>Single responsive interface for all media types</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">React.js</span>
+                  <span class="tech-tag">Django REST</span>
+                  <span class="tech-tag">PostgreSQL</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           SKILLS SECTION with Interactive Terminal
+           ============================================ -->
+      <section class="skills" id="skills">
+        <div class="container">
+          <div class="skills-header reveal">
+            <p class="section-label">Expertise</p>
+            <h2 class="section-title">
+              <span class="accent">Technical</span>
+              <span>Skills</span>
+            </h2>
+          </div>
+
+          <!-- Skill Categories - Matching Resume Exactly -->
+          <div class="skills-grid reveal">
+            <div class="skill-category" data-command="languages">
+              <div class="skill-category-icon">{ }</div>
+              <h3 class="skill-category-title">Languages</h3>
+              <p class="skill-category-items">Java, Python, C, C++, JavaScript, VB.NET</p>
+            </div>
+            <div class="skill-category" data-command="databases">
+              <div class="skill-category-icon">⬡</div>
+              <h3 class="skill-category-title">Databases</h3>
+              <p class="skill-category-items">MySQL, PostgreSQL, Oracle, Microsoft Access</p>
+            </div>
+            <div class="skill-category" data-command="frameworks">
+              <div class="skill-category-icon">⚛</div>
+              <h3 class="skill-category-title">Web Technologies</h3>
+              <p class="skill-category-items">
+                HTML, CSS, React.js, Django REST Framework, jQuery, ASP.NET
+              </p>
+            </div>
+            <div class="skill-category" data-command="tools">
+              <div class="skill-category-icon">⚙</div>
+              <h3 class="skill-category-title">Tools & Frameworks</h3>
+              <p class="skill-category-items">TensorFlow, Keras, CNN, Git, Linux, Windows, macOS</p>
+            </div>
+          </div>
+
+          <!-- Certifications -->
+          <div class="certifications reveal">
+            <h3 class="certifications-title">Certifications</h3>
+            <div class="certifications-list">
+              <div class="certification-item">
+                <span class="certification-name">Advanced Learning Algorithms</span>
+                <span class="certification-source">Coursera</span>
+              </div>
+              <div class="certification-item">
+                <span class="certification-name"
+                  >Supervised Machine Learning: Regression and Classification</span
+                >
+                <span class="certification-source">Coursera</span>
+              </div>
+              <div class="certification-item">
+                <span class="certification-name">Python and Django Full Stack Web Development</span>
+                <span class="certification-source">Udemy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Terminal - UNIQUE CREATIVE COMPONENT -->
+          <div class="terminal-wrapper reveal">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">kashish@portfolio: ~/skills</span>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+              <div class="terminal-output" id="terminalOutput">
+                <div class="terminal-line">
+                  <span style="color: #888">Welcome! Type </span>
+                  <span class="cmd-highlight">'help'</span>
+                  <span style="color: #888"> to see available commands.</span>
+                </div>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <div class="terminal-input-wrapper">
+                  <input
+                    type="text"
+                    class="terminal-input"
+                    id="terminalInput"
+                    autocomplete="off"
+                    spellcheck="false"
+                    aria-label="Terminal input"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+           CONTACT SECTION
+           ============================================ -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <h2 class="contact-title">
+                <span class="accent">Let's</span>
+                <span>Connect</span>
+              </h2>
+              <p class="contact-text">
+                I'm currently looking for <strong>Summer 2026</strong> internship opportunities.
+                Whether you have a question or just want to say hi, I'll do my best to get back to
+                you!
+              </p>
+              <div class="contact-details">
+                <a href="mailto:khatri.kas@northeastern.edu" class="contact-item">
+                  <div class="contact-icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                      />
+                      <path d="M22 6l-10 7L2 6" />
+                    </svg>
+                  </div>
+                  <span>khatri.kas@northeastern.edu</span>
+                </a>
+                <a href="tel:+16173759210" class="contact-item">
+                  <div class="contact-icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"
+                      />
+                    </svg>
+                  </div>
+                  <span>+1 (617) 375-9210</span>
+                </a>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <span>Boston, Massachusetts, 02215</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/kashish-khatri-b5a762271/"
+                  class="contact-item"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                      />
+                    </svg>
+                  </div>
+                  <span>LinkedIn</span>
+                </a>
+                <a
+                  href="https://github.com/kashish-219"
+                  class="contact-item"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <div class="contact-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </div>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+            <div class="contact-form-wrapper reveal reveal-delay-2">
+              <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                  <label for="name" class="form-label">Your Name</label>
+                  <input type="text" id="name" name="name" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Your Email</label>
+                  <input type="email" id="email" name="email" class="form-input" required />
+                </div>
+                <div class="form-group">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-textarea"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="form-btn">Send Message</button>
+                <div class="form-success" id="formSuccess">
+                  Thank you! Your message has been sent successfully.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-links">
+            <a href="./pages/resume.html" class="footer-link">Resume</a>
+            <a href="./pages/ai-assistant.html" class="footer-link">AI Assistant</a>
+            <a
+              href="https://www.linkedin.com/in/kashish-khatri-b5a762271/"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+            <a
+              href="https://github.com/kashish-219"
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </div>
+          <p class="footer-text">© 2026 Kashish Khatri. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script type="module" src="./js/main.js"></script>
+
+    <!-- Fallback inline script for direct file opening -->
+    <script>
+      // Make content visible immediately
+      document.addEventListener("DOMContentLoaded", function () {
+        // Show all reveal elements
+        document.querySelectorAll(".reveal").forEach(function (el) {
+          el.style.opacity = "1";
+          el.style.transform = "translateY(0)";
+        });
+
+        // Mobile navigation toggle
+        var navToggle = document.getElementById("navToggle");
+        var navMenu = document.getElementById("navMenu");
+
+        if (navToggle && navMenu) {
+          navToggle.addEventListener("click", function () {
+            navMenu.classList.toggle("active");
+          });
+        }
+
+        // Header scroll effect
+        var header = document.getElementById("header");
+        if (header) {
+          window.addEventListener("scroll", function () {
+            if (window.scrollY > 50) {
+              header.classList.add("scrolled");
+            } else {
+              header.classList.remove("scrolled");
+            }
+          });
+        }
+
+        // Contact form handling
+        var contactForm = document.getElementById("contactForm");
+        var formSuccess = document.getElementById("formSuccess");
+
+        if (contactForm) {
+          contactForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            if (formSuccess) {
+              formSuccess.classList.add("show");
+              contactForm.reset();
+              setTimeout(function () {
+                formSuccess.classList.remove("show");
+              }, 5000);
+            }
+          });
+        }
+
+        // Simple terminal functionality
+        var terminalInput = document.getElementById("terminalInput");
+        var terminalOutput = document.getElementById("terminalOutput");
+
+        if (terminalInput && terminalOutput) {
+          var commands = {
+            help: "Commands: help, skills, languages, databases, web, tools, projects, education, experience, contact, certs, clear",
+            skills:
+              "Languages: Java, Python, C, C++, JavaScript, VB.NET\nDatabases: MySQL, PostgreSQL, Oracle, MS Access\nWeb: HTML, CSS, React.js, Django REST, jQuery, ASP.NET\nTools: TensorFlow, Keras, CNN, Git, Linux",
+            languages: "Java, Python, C, C++, JavaScript, VB.NET",
+            databases: "MySQL, PostgreSQL, Oracle, Microsoft Access",
+            web: "HTML, CSS, React.js, Django REST Framework, jQuery, ASP.NET",
+            tools: "TensorFlow, Keras, CNN, Git, Linux, Windows, macOS",
+            projects:
+              "1. MedBuddy - Healthcare Platform (6 Azure AI services)\n2. VideoGen.AI - AI Video Generation\n3. Skin Disease Prediction - 87.6% accuracy\n4. Book-E-Pedia - Digital Library",
+            education: "MS CS @ Northeastern (3.33 GPA)\nBCA @ St. Xavier's (8.98/10, Top 3%)",
+            experience:
+              "Software Developer Intern @ Silver Touch Technologies (Jun 2024 - Apr 2025)",
+            contact:
+              "Email: khatri.kas@northeastern.edu\nPhone: +1 (617) 375-9210\nLocation: Boston, MA",
+            certs:
+              "Advanced Learning Algorithms (Coursera)\nSupervised ML (Coursera)\nDjango Full Stack (Udemy)",
+            clear: "CLEAR",
+          };
+
+          terminalInput.addEventListener("keypress", function (e) {
+            if (e.key === "Enter") {
+              var cmd = terminalInput.value.toLowerCase().trim();
+              var output =
+                commands[cmd] || "Command not found. Type 'help' for available commands.";
+
+              if (output === "CLEAR") {
+                terminalOutput.innerHTML =
+                  "<div style='color:#888'>Terminal cleared. Type 'help' for commands.</div>";
+              } else {
+                var newLine = document.createElement("div");
+                newLine.innerHTML =
+                  "<span style='color:#e63946'>$</span> " +
+                  cmd +
+                  "<br><pre style='color:#fff;margin:10px 0;white-space:pre-wrap'>" +
+                  output +
+                  "</pre>";
+                terminalOutput.appendChild(newLine);
+              }
+
+              terminalInput.value = "";
+              terminalOutput.parentElement.scrollTop = terminalOutput.parentElement.scrollHeight;
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
