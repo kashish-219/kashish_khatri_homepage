@@ -448,9 +448,14 @@ export const initTerminal = () => {
   terminalInput.addEventListener("keydown", handleKeyDown);
 
   // Focus terminal on click
-  document.querySelector(".terminal").addEventListener("click", () => {
-    terminalInput.focus();
-  });
+  // Check terminal element exists before adding event listener
+  // When loading pages without a terminal element
+  const terminalElement = document.querySelector(".terminal");
+  if (terminalElement) {
+    terminalElement.addEventListener("click", () => {
+      terminalInput.focus();
+    });
+  }
 
   // Handle skill category clicks to auto-fill terminal
   document.querySelectorAll(".skill-category").forEach((category) => {

@@ -119,6 +119,7 @@ export const initContactForm = () => {
     const data = Object.fromEntries(formData);
 
     // Log form data (in production, this would send to a backend)
+    // Note: You could add "form is currently for demonstration purposes, please email me directly at khatri.kas@northeastern.edu"
     console.log("Form submitted:", data);
 
     // Show success message

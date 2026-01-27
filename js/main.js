@@ -19,8 +19,9 @@ const initApp = () => {
   // Initialize typing animation in hero (skip if element doesn't exist)
   try {
     initTyping();
-  } catch (e) {
-    console.log("Typing animation skipped");
+  } catch (error) {
+    // Log actual errors (not missing elements, which are handled internally)
+    console.error("Failed to initialize typing animation:", error);
   }
 
   // Initialize the interactive terminal (UNIQUE COMPONENT)
@@ -35,8 +36,9 @@ const initApp = () => {
   // Initialize animated counters
   try {
     initCounters();
-  } catch (e) {
-    console.log("Counters skipped");
+  } catch (error) {
+    // Log actual errors (not missing elements, which are handled internally)
+    console.error("Failed to initialize counters:", error);
   }
 
   // Log initialization complete
