@@ -104,33 +104,60 @@ export const initContactForm = () => {
   };
 
   /**
-   * Handle form submission
-   * @param {Event} event - Submit event
+   * Handle form submission — sends via Formspree to your email
+   * SETUP: Sign up at https://formspree.io, create a form, paste form ID below
    */
-  const handleSubmit = (event) => {
+  const FORMSPREE_ID = "xpqbgkov"; // <-- REPLACE with your actual Formspree form ID
+
+  const handleSubmit = async (event) => {
     event.preventDefault();
 
     if (!validateForm()) {
       return;
     }
 
-    // Get form data
-    const formData = new FormData(form);
-    const data = Object.fromEntries(formData);
+    const submitBtn = form.querySelector(".form-btn");
+    const originalBtnText = submitBtn ? submitBtn.textContent : "";
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+    }
 
-    // Log form data (in production, this would send to a backend)
-    console.log("Form submitted:", data);
+    try {
+      const formData = new FormData(form);
+      const response = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+        method: "POST",
+        body: formData,
+        headers: { Accept: "application/json" },
+      });
 
-    // Show success message
-    form.style.display = "none";
-    successMessage.hidden = false;
+      if (!response.ok) throw new Error("Form submission failed");
 
-    // Reset form after delay
-    setTimeout(() => {
-      form.reset();
-      form.style.display = "flex";
-      successMessage.hidden = true;
-    }, 5000);
+      // Show success message
+      form.style.display = "none";
+      if (successMessage) {
+        successMessage.textContent = "Thank you! Your message has been sent successfully.";
+        successMessage.hidden = false;
+      }
+
+      // Reset after delay
+      setTimeout(() => {
+        form.reset();
+        form.style.display = "flex";
+        if (successMessage) successMessage.hidden = true;
+      }, 5000);
+    } catch (err) {
+      if (successMessage) {
+        successMessage.textContent =
+          "Oops! Something went wrong. Please email me directly at khatri.kas@northeastern.edu";
+        successMessage.hidden = false;
+      }
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+      }
+    }
   };
 
   /**

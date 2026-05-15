@@ -40,7 +40,6 @@
           <li><a href="#skills" class="nav-link">Skills</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
           <li><a href="./pages/resume.html" class="nav-link">Resume</a></li>
-          <li><a href="./pages/ai-assistant.html" class="nav-link">AI Assistant</a></li>
         </ul>
 
         <button
@@ -272,6 +271,8 @@
       <!-- ============================================
            PROJECTS SECTION
            ============================================ -->
+      
+
       <section class="projects" id="projects">
         <div class="container">
           <div class="projects-header reveal">
@@ -282,23 +283,50 @@
             </h2>
           </div>
           <div class="projects-grid">
-            <!-- Featured Project: MedBuddy -->
-            <article class="project-card featured reveal">
+
+            <!-- Project: FundTank -->
+            <article class="project-card reveal reveal-delay-2">
               <div class="project-image-wrapper">
-                <!-- UPLOAD: projects/medbuddy.jpg (800x500px) -->
+                <!-- UPLOAD: projects/fundtank.jpg (800x500px) -->
                 <img
-                  src="./images/projects/medbuddy.jpg"
-                  alt="MedBuddy Healthcare Platform"
+                  src="./images/projects/FundTank.png"
+                  alt="FundTank Startup Simulation"
                   class="project-image"
                 />
                 <div class="project-overlay"></div>
                 <div class="project-links">
                   <a
-                    href="https://medbuddy-frontend-prod.purplehill-994094c4.centralus.azurecontainerapps.io/register"
+                    href="https://github.com/kashish-219/FundTank"
                     class="project-link"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="View Demo"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://youtu.be/VTpKib3byGo"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch Demo Video"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://fundtank.onrender.com"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Live Demo"
                   >
                     <svg
                       width="20"
@@ -316,52 +344,346 @@
                 </div>
               </div>
               <div class="project-content">
-                <span class="project-label">Healthcare • Jan 2026</span>
-                <h3 class="project-title">
-                  MedBuddy - Healthcare Prescription Management Platform
-                </h3>
+                <span class="project-label">Full Stack • CS5610 • Mar 2026</span>
+                <h3 class="project-title">FundTank - Startup Simulation Platform</h3>
                 <p class="project-description">
-                  Integrated <strong>6 Azure AI services</strong> (Computer Vision, OpenAI, Speech,
-                  Maps, Communication Services, Translator) into a full-stack healthcare platform
-                  built with Django REST Framework and React.js. Reduced manual prescription entry
-                  by 80% through Azure Computer Vision OCR and OpenAI-powered drug interaction
-                  analysis.
+                  A community-driven platform where users roleplay as <strong>entrepreneurs and
+                  investors</strong> in a fictional startup ecosystem. Entrepreneurs create pitches
+                  with business plans and budgets, while investors allocate fake currency and vote
+                  on ventures — like a simplified <strong>Shark Tank meets a stock market game</strong>.
                 </p>
                 <ul class="project-highlights">
-                  <li>
-                    Supports <strong>5 distinct user roles</strong>: patients, doctors, pharmacies,
-                    laboratories, admin
-                  </li>
+                  <li>Startup pitches with category filtering, voting, and funding leaderboards</li>
+                  <li>Investor portfolios with budget allocation and return tracking</li>
+                  <li>Seeded with <strong>1,100+ records</strong> (startups, investors, comments)</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">React.js</span>
+                  <span class="tech-tag">Express.js</span>
+                  <span class="tech-tag">MongoDB</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">Render</span>
+                </div>
+              </div>
+            </article>
+
+             <!-- Project: API Quest -->
+            <article class="project-card reveal reveal-delay-1">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/apiquest.jpg (800x500px) -->
+                <div
+                  class="project-image project-image-placeholder"
+                  role="img"
+                  aria-label="API Quest project placeholder"
+                  style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #7c3aed 100%); font-size: 2.5rem;"
+                >
+                  API Quest
+                </div>
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/api-quest"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://youtu.be/koKTSf5oYzk"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch Demo Video"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Hackathon • The Open Accelerator • Mar 2026</span>
+                <h3 class="project-title">API Quest - Agentic Dungeon Crawler RPG</h3>
+                <p class="project-description">
+                  A dungeon crawler RPG where <strong>every room is an API endpoint</strong>,
+                  every monster is an HTTP error code, and the Dungeon Master is a
+                  <strong>Granite-3B model running 100% locally</strong> inside Podman containers.
+                  No cloud, no API keys — reached the judging round.
+                </p>
+                <ul class="project-highlights">
+                  <li><strong>3 rootless Podman containers</strong> orchestrated via podman-compose</li>
+                  <li>Live MCP trace panel showing real tool calls, payloads, and latency</li>
+                  <li><strong>5 MCP tools</strong> with FastMCP for Claude Desktop integration</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">FastAPI</span>
+                  <span class="tech-tag">MCP</span>
+                  <span class="tech-tag">Podman</span>
+                  <span class="tech-tag">Ollama</span>
+                  <span class="tech-tag">Granite-3B</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project: FormBuddy -->
+            <article class="project-card reveal">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/formbuddy.jpg (800x500px) -->
+                <img
+                  src="./images/projects/FormBuddy.jpg"
+                  alt="FormBuddy Voice AI Agent"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/form-buddy"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://youtu.be/5cWImT6RK4w"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch Demo Video"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">AI Hackathon • Frontiers Gen-AI • Mar 2026</span>
+                <h3 class="project-title">FormBuddy - Voice-Powered Government Form Assistant</h3>
+                <p class="project-description">
+                  Built a <strong>voice-first AI agent</strong> at the Frontiers Gen-AI Hackathon
+                  (The Engine, Cambridge) that helps immigrants fill U.S. government forms by
+                  speaking in their own language. Powered by Gemini 2.5 Flash with native audio,
+                  Google ADK for agent orchestration, and Vertex AI RAG Engine with
+                  <strong>27 government instruction documents</strong>.
+                </p>
+                <ul class="project-highlights">
+                  <li><strong>10 supported forms</strong> including I-765, 1040-NR, 8843, W-7</li>
+                  <li><strong>24+ languages</strong> with real-time voice conversations</li>
+                  <li>Live PDF filling with pypdf — fields populate as you speak</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">Gemini 2.5 Flash</span>
+                  <span class="tech-tag">Google ADK</span>
+                  <span class="tech-tag">Vertex AI RAG</span>
+                  <span class="tech-tag">FastAPI</span>
+                  <span class="tech-tag">Cloud Run</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project: VentSpace -->
+            <article class="project-card reveal reveal-delay-2">
+              <div class="project-image-wrapper">
+                <div
+                  class="project-image project-image-placeholder"
+                  role="img"
+                  aria-label="VentSpace project placeholder"
+                  style="background: linear-gradient(135deg, #6a4c93 0%, #b298dc 50%, #f97171 100%); font-size: 2.5rem;"
+                >
+                  VentSpace
+                </div>
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/shehack26-final-submissions-team-2"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://youtu.be/qJl6RKurQww"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch Demo Video"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Hackathon • SheHack 2026 • Mar 2026</span>
+                <h3 class="project-title">VentSpace - Safe Space for Expression</h3>
+                <p class="project-description">
+                  Built at <strong>SheHack 2026</strong> (women-in-tech hackathon) as part of
+                  Team 2's final submission. A platform offering a
+                  <strong>judgment-free space</strong> for users to share thoughts, feelings, and
+                  experiences anonymously — with community support and resources for emotional
+                  well-being.
+                </p>
+                <ul class="project-highlights">
+                  <li>Anonymous posting with community-driven support and reactions</li>
+                  <li>Curated mental wellness resources surfaced contextually</li>
+                  <li>Built in <strong>under 24 hours</strong> as a team submission</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">React.js</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">Express.js</span>
+                  <span class="tech-tag">MongoDB</span>
+                </div>
+              </div>
+            </article>
+
+
+            <!-- Project: PickupPro -->
+            <article class="project-card reveal reveal-delay-3">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/pickuppro.jpg (800x500px) -->
+                <img
+                  src="./images/projects/PickUpPro.png"
+                  alt="PickupPro Sports Platform"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/PickupPro"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://youtu.be/apkBMMAXPas"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch Demo Video"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                      />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://pickuppro.onrender.com/"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View Live Demo"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Full Stack • CS5610 • Fall 2025</span>
+                <h3 class="project-title">PickupPro - Sports Coordination Platform</h3>
+                <p class="project-description">
+                  A community-driven SPA connecting local athletes to casual pickup sports games.
+                  Users create games with sport type, location, and player limits while others
+                  <strong>browse, filter, and join with a single click</strong>. Features automatic
+                  waitlists and a <strong>player reputation system</strong> with sportsmanship ratings.
+                </p>
+                <ul class="project-highlights">
+                  <li>Game CRUD with filtering by sport, date, and location</li>
+                  <li>Player rating and reputation system with sportsmanship scores</li>
+                  <li>Dockerized with role-based access and session management</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">Vanilla JS</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">Express.js</span>
+                  <span class="tech-tag">MongoDB</span>
+                  <span class="tech-tag">Docker</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project: MedBuddy -->
+            <article class="project-card reveal reveal-delay-4">
+              <div class="project-image-wrapper">
+                <!-- UPLOAD: projects/medbuddy.jpg (800x500px) -->
+                <img
+                  src="./images/projects/medbuddy.jpg"
+                  alt="MedBuddy Healthcare Platform"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+   
+              </div>
+              <div class="project-content">
+                <span class="project-label">Healthcare • Microsoft Imagine Cup • Jan 2026</span>
+                <h3 class="project-title">MedBuddy - Healthcare Prescription Management Platform</h3>
+                <p class="project-description">
+                  Integrated <strong>6 Azure AI services</strong> (Computer Vision, OpenAI, Speech,
+                  Maps, Communication Services, Translator) into a full-stack healthcare platform.
+                  Reduced manual prescription entry by <strong>80%</strong> through OCR and
+                  AI-powered drug interaction analysis.
+                </p>
+                <ul class="project-highlights">
+                  <li><strong>5 user roles</strong>: patients, doctors, pharmacies, labs, admin</li>
                   <li>Automated medication reminders and lab report processing</li>
                   <li>Real-time translation across <strong>10+ languages</strong></li>
                 </ul>
                 <div class="project-tech">
                   <span class="tech-tag">Django REST</span>
                   <span class="tech-tag">React.js</span>
-                  <span class="tech-tag">Azure Computer Vision</span>
-                  <span class="tech-tag">Azure OpenAI</span>
-                  <span class="tech-tag">Azure Speech</span>
-                  <span class="tech-tag">Azure Translator</span>
-                </div>
-                <div class="project-metrics">
-                  <div class="metric">
-                    <span class="metric-value">80%</span>
-                    <span class="metric-label">Less Manual Entry</span>
-                  </div>
-                  <div class="metric">
-                    <span class="metric-value">6</span>
-                    <span class="metric-label">Azure AI Services</span>
-                  </div>
-                  <div class="metric">
-                    <span class="metric-value">5</span>
-                    <span class="metric-label">User Roles</span>
-                  </div>
+                  <span class="tech-tag">Azure AI</span>
+                  <span class="tech-tag">PostgreSQL</span>
+                  <span class="tech-tag">Azure Container Apps</span>
                 </div>
               </div>
             </article>
 
             <!-- Project: VideoGen.AI -->
-            <article class="project-card reveal reveal-delay-1">
+            <article class="project-card reveal reveal-delay-5">
               <div class="project-image-wrapper">
                 <!-- UPLOAD: projects/videogen.jpg (800x500px) -->
                 <img
@@ -410,8 +732,60 @@
               </div>
             </article>
 
+            <!-- Project: CalendarApplication -->
+            <article class="project-card reveal reveal-delay-6">
+              <div class="project-image-wrapper">
+                <div
+                  class="project-image project-image-placeholder"
+                  role="img"
+                  aria-label="Calendar Application project placeholder"
+                  style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);"
+                >
+                  CAL
+                </div>
+                <div class="project-overlay"></div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kashish-219/CalendarApplication"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View GitHub"
+                  >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <span class="project-label">Java • CS5010 • Spring 2026</span>
+                <h3 class="project-title">Calendar Application - Apple-Inspired Scheduler</h3>
+                <p class="project-description">
+                  A feature-rich, <strong>Apple Calendar-inspired desktop application</strong> built
+                  with Java Swing and a strict MVC architecture. Handles real-world scheduling
+                  complexity — <strong>multiple calendars across timezones</strong>, recurring
+                  events with custom patterns, and seamless export to CSV and iCal formats.
+                </p>
+                <ul class="project-highlights">
+                  <li>Four views — Day, Week, Month, and Year — with hourly slot detail</li>
+                  <li>Three modes: GUI, interactive CLI, and headless batch processing</li>
+                  <li><strong>70+ test classes</strong> with JUnit 5, Mockito, and PIT mutation testing</li>
+                </ul>
+                <div class="project-tech">
+                  <span class="tech-tag">Java 11</span>
+                  <span class="tech-tag">Swing</span>
+                  <span class="tech-tag">MVC</span>
+                  <span class="tech-tag">Gradle</span>
+                  <span class="tech-tag">JUnit 5</span>
+                </div>
+              </div>
+            </article>
+
             <!-- Project: Skin Disease Prediction -->
-            <article class="project-card reveal reveal-delay-2">
+            <article class="project-card reveal reveal-delay-6">
               <div class="project-image-wrapper">
                 <!-- UPLOAD: projects/skinml.jpg (800x500px) -->
                 <img
@@ -468,7 +842,7 @@
             </article>
 
             <!-- Project: Book-E-Pedia (from internship) -->
-            <article class="project-card reveal reveal-delay-3">
+            <article class="project-card reveal reveal-delay-7">
               <div class="project-image-wrapper">
                 <!-- UPLOAD: projects/bookepedia.jpg (800x500px) -->
                 <img
@@ -573,38 +947,6 @@
               <div class="certification-item">
                 <span class="certification-name">Python and Django Full Stack Web Development</span>
                 <span class="certification-source">Udemy</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Interactive Terminal - UNIQUE CREATIVE COMPONENT -->
-          <div class="terminal-wrapper reveal">
-            <div class="terminal-header">
-              <span class="terminal-dot red"></span>
-              <span class="terminal-dot yellow"></span>
-              <span class="terminal-dot green"></span>
-              <span class="terminal-title">kashish@portfolio: ~/skills</span>
-            </div>
-            <div class="terminal-body" id="terminalBody">
-              <div class="terminal-output" id="terminalOutput">
-                <div class="terminal-line">
-                  <span style="color: #888">Welcome! Type </span>
-                  <span class="cmd-highlight">'help'</span>
-                  <span style="color: #888"> to see available commands.</span>
-                </div>
-              </div>
-              <div class="terminal-line">
-                <span class="terminal-prompt">$</span>
-                <div class="terminal-input-wrapper">
-                  <input
-                    type="text"
-                    class="terminal-input"
-                    id="terminalInput"
-                    autocomplete="off"
-                    spellcheck="false"
-                    aria-label="Terminal input"
-                  />
-                </div>
               </div>
             </div>
           </div>
@@ -748,7 +1090,6 @@
         <div class="footer-content">
           <div class="footer-links">
             <a href="./pages/resume.html" class="footer-link">Resume</a>
-            <a href="./pages/ai-assistant.html" class="footer-link">AI Assistant</a>
             <a
               href="https://www.linkedin.com/in/kashish-khatri-b5a762271/"
               class="footer-link"
@@ -804,70 +1145,55 @@
           });
         }
 
-        // Contact form handling
+        // Contact form handling — sends messages via Formspree to your email
+        // SETUP: Sign up at https://formspree.io, create a form, paste the form ID below
+        var FORMSPREE_ID = "xpqbgkov"; // <-- REPLACE with your actual Formspree form ID
+
         var contactForm = document.getElementById("contactForm");
         var formSuccess = document.getElementById("formSuccess");
 
         if (contactForm) {
-          contactForm.addEventListener("submit", function (e) {
+          contactForm.addEventListener("submit", async function (e) {
             e.preventDefault();
-            if (formSuccess) {
-              formSuccess.classList.add("show");
-              contactForm.reset();
-              setTimeout(function () {
-                formSuccess.classList.remove("show");
-              }, 5000);
+
+            var submitBtn = contactForm.querySelector(".form-btn");
+            var originalBtnText = submitBtn ? submitBtn.textContent : "";
+            if (submitBtn) {
+              submitBtn.disabled = true;
+              submitBtn.textContent = "Sending...";
             }
-          });
-        }
 
-        // Simple terminal functionality
-        var terminalInput = document.getElementById("terminalInput");
-        var terminalOutput = document.getElementById("terminalOutput");
+            try {
+              var formData = new FormData(contactForm);
+              var response = await fetch("https://formspree.io/f/" + FORMSPREE_ID, {
+                method: "POST",
+                body: formData,
+                headers: { Accept: "application/json" },
+              });
 
-        if (terminalInput && terminalOutput) {
-          var commands = {
-            help: "Commands: help, skills, languages, databases, web, tools, projects, education, experience, contact, certs, clear",
-            skills:
-              "Languages: Java, Python, C, C++, JavaScript, VB.NET\nDatabases: MySQL, PostgreSQL, Oracle, MS Access\nWeb: HTML, CSS, React.js, Django REST, jQuery, ASP.NET\nTools: TensorFlow, Keras, CNN, Git, Linux",
-            languages: "Java, Python, C, C++, JavaScript, VB.NET",
-            databases: "MySQL, PostgreSQL, Oracle, Microsoft Access",
-            web: "HTML, CSS, React.js, Django REST Framework, jQuery, ASP.NET",
-            tools: "TensorFlow, Keras, CNN, Git, Linux, Windows, macOS",
-            projects:
-              "1. MedBuddy - Healthcare Platform (6 Azure AI services)\n2. VideoGen.AI - AI Video Generation\n3. Skin Disease Prediction - 87.6% accuracy\n4. Book-E-Pedia - Digital Library",
-            education: "MS CS @ Northeastern (3.33 GPA)\nBCA @ St. Xavier's (8.98/10, Top 3%)",
-            experience:
-              "Software Developer Intern @ Silver Touch Technologies (Jun 2024 - Apr 2025)",
-            contact:
-              "Email: khatri.kas@northeastern.edu\nPhone: +1 (617) 375-9210\nLocation: Boston, MA",
-            certs:
-              "Advanced Learning Algorithms (Coursera)\nSupervised ML (Coursera)\nDjango Full Stack (Udemy)",
-            clear: "CLEAR",
-          };
-
-          terminalInput.addEventListener("keypress", function (e) {
-            if (e.key === "Enter") {
-              var cmd = terminalInput.value.toLowerCase().trim();
-              var output =
-                commands[cmd] || "Command not found. Type 'help' for available commands.";
-
-              if (output === "CLEAR") {
-                terminalOutput.innerHTML =
-                  "<div style='color:#888'>Terminal cleared. Type 'help' for commands.</div>";
+              if (response.ok) {
+                if (formSuccess) {
+                  formSuccess.textContent = "Thank you! Your message has been sent successfully.";
+                  formSuccess.classList.add("show");
+                }
+                contactForm.reset();
+                setTimeout(function () {
+                  if (formSuccess) formSuccess.classList.remove("show");
+                }, 5000);
               } else {
-                var newLine = document.createElement("div");
-                newLine.innerHTML =
-                  "<span style='color:#e63946'>$</span> " +
-                  cmd +
-                  "<br><pre style='color:#fff;margin:10px 0;white-space:pre-wrap'>" +
-                  output +
-                  "</pre>";
-                terminalOutput.appendChild(newLine);
+                throw new Error("Form submission failed");
               }
-
-              terminalInput.value = "";
-              terminalOutput.parentElement.scrollTop = terminalOutput.parentElement.scrollHeight;
+            } catch (err) {
+              if (formSuccess) {
+                formSuccess.textContent =
+                  "Oops! Something went wrong. Please email me directly at khatri.kas@northeastern.edu";
+                formSuccess.classList.add("show");
+              }
+            } finally {
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalBtnText;
+              }
             }
           });
         }
