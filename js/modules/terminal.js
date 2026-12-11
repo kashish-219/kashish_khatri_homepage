@@ -120,23 +120,38 @@ Available commands:
     output: `
 <span style="color: #e63946;">═══ FEATURED PROJECTS ═══</span>
 
-<span style="color: #e63946;">1. MedBuddy</span> - Healthcare Prescription Management (Jan 2026)
+<span style="color: #e63946;">1. Vantage</span> - Interactive AI Documentary Engine (HackPrinceton, Nov 2026)
+   • Multi-agent pipeline: Director, Researcher, Narrator, Fact-checker
+   • Grounded in 50+ curated sources, shows where they disagree
+   <span style="color: #888;">Tech: FastAPI, React, ChromaDB, Gemini, ElevenLabs</span>
+
+<span style="color: #e63946;">2. aartee.</span> - AI Rent Agent for NYC Tenants (DivHacks, Sep 2026)
+   • Splits ConEd bills, pays rent on its own in RLUSD on the XRPL
+   • Pays only the verified landlord, never an illegal fee
+   <span style="color: #888;">Tech: Next.js, Gemini, XRPL, Photon</span>
+
+<span style="color: #e63946;">3. Grounded RAG Fact-Checker</span> - Immigration &amp; Tax Law (CS6180, Aug 2026)
+   • Hybrid retrieval with cross-encoder rerank + authority prior
+   • Mechanical quote verification, fully local on Ollama
+   <span style="color: #888;">Tech: Python, Ollama, FAISS, BM25</span>
+
+<span style="color: #e63946;">4. MedBuddy</span> - Healthcare Prescription Management (Jan 2026)
    • Integrated 6 Azure AI services
    • 80% reduction in manual prescription entry
    • Supports 5 user roles, 10+ languages
    <span style="color: #888;">Tech: Django REST, React.js, Azure AI</span>
 
-<span style="color: #e63946;">2. VideoGen.AI</span> - AI Video Generation (Nov 2025)
+<span style="color: #e63946;">5. VideoGen.AI</span> - AI Video Generation (Nov 2025)
    • Video creation in under 90 seconds
    • 95% API reliability, 100+ daily requests
    <span style="color: #888;">Tech: Stability AI, Replicate API, Flask</span>
 
-<span style="color: #e63946;">3. Book-E-Pedia</span> - Digital Library (2024)
+<span style="color: #e63946;">6. Book-E-Pedia</span> - Digital Library (2024)
    • 40% faster content search
    • 25% boost in user engagement
    <span style="color: #888;">Tech: React.js, Django REST, PostgreSQL</span>
 
-<span style="color: #e63946;">4. Skin Disease Prediction</span> - ML Research (Jan 2025)
+<span style="color: #e63946;">7. Skin Disease Prediction</span> - ML Research (Jan 2025)
    • 87.6% accuracy with CNN
    • Custom dataset of 5,000+ images
    <span style="color: #888;">Tech: TensorFlow, Keras, CNN, Python</span>
